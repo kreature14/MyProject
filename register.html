@@ -1,1 +1,46 @@
-<h1>Register Page</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | MyProject</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">MyProject</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html" class="active">Register</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="form-box">
+            <h1>Create Account</h1>
+            <form onsubmit="alert('Account created (demo)!'); return false;">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Tanmay" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create password" required>
+
+                <button type="submit" class="btn">Register</button>
+            </form>
+            <p style="text-align: center; margin-top: 1rem; color: var(--muted); font-size: 0.9rem;">
+                Already have an account? <a href="login.html" style="color: var(--accent);">Login</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        Built by Tanmay &bull; Hosted on GitHub Pages
+    </footer>
+</body>
+</html>

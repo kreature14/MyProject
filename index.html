@@ -3,32 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - MyProject</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
-        nav { background-color: #333; padding: 15px; text-align: center; }
-        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
-        nav a:hover { color: #ffcc00; }
-        .container { max-width: 800px; margin: 40px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-    </style>
+    <title>Home | MyProject</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <a href="index.html" class="logo">MyProject</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
     </nav>
 
-    <div class="container">
-        <h1>Welcome to MyProject</h1>
-        <p> <H1>UPDATED HOMEPAGE CONTENT </H1></p>
-        <p>This is the homepage of our Git and GitHub practice project.</p>
-        <h3>Features:</h3>
-        <ul>
-            <li>Clean HTML5 Structure</li>
-            <li>Version Controlled with Git</li>
-            <li>Hosted on GitHub</li>
-        </ul>
-    </div>
+    <main class="container">
+        <section class="hero">
+            <h1>Welcome to MyProject</h1>
+            <p>A clean, responsive static site built with HTML & CSS, version-controlled with Git, and deployed on GitHub Pages.</p>
+            <a href="register.html" class="btn">Get Started</a>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h3>Git Workflow</h3>
+                <p>Managed using branches (`feature-login`, `feature-register`), clean commits, and merges into `main`.</p>
+            </div>
+            <div class="card">
+                <h3>Modern UI</h3>
+                <p>Shared stylesheet with a dark slate theme, responsive grid cards, and clean navigation.</p>
+            </div>
+            <div class="card">
+                <h3>Live Deployment</h3>
+                <p>Hosted directly from the `main` branch via GitHub Pages.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Built by Tanmay &bull; Hosted on GitHub Pages
+    </footer>
 </body>
 </html>
